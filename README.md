@@ -2,7 +2,7 @@
 
 Landing page do ateliê Espaço D'zane, construída em React, Vite e Tailwind CSS. A seção de avaliações incorpora, por iframe, o widget independente publicado em `https://espaco-dzane-avaliacoes.vercel.app/widget`.
 
-- Site publicado: https://espaco-dzane-site.vercel.app/
+- Site publicado: https://www.dzane.com.br/
 - Repositório: https://github.com/jvictorsantana21-wq/espaco-dzane-site
 
 ## Desenvolvimento
