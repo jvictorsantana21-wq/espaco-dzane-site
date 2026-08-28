@@ -18,6 +18,8 @@
 
 ## Resultado técnico
 
+- GitHub: `https://github.com/jvictorsantana21-wq/espaco-dzane-site`.
+- Publicação: `https://espaco-dzane-site.vercel.app/`.
 - Instalação reproduzível: `pnpm install --frozen-lockfile`.
 - Tipagem da aplicação: `pnpm check`, sem erros.
 - Build de produção: `pnpm build`, concluído sem erros.
