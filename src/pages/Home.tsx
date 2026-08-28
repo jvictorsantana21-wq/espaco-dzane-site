@@ -33,8 +33,8 @@ const steps = [
 ];
 
 const contactLinks = {
-  whatsapp: "https://wa.me/5521987339633?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20sobre%20um%20ajuste%20de%20roupa.",
-  phone: "tel:+5521987339633",
+  whatsapp: "https://wa.me/5521990289491?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20sobre%20um%20ajuste%20de%20roupa.",
+  phone: "tel:+5521990289491",
   address: "https://www.google.com/maps/dir/?api=1&destination=Rua%20Joao%20Gualberto%20Braga%2096%2C%20Campo%20Grande%2C%20Rio%20de%20Janeiro%2C%20RJ",
   googleReview: "https://www.google.com/search?kgmid=/g/11wr68cn2x&q=Espa%C3%A7o+Dzane#lrd=0x9be1593f26a339:0xc43f72f93c501a64,3,,,,",
   instagramAtelier: "https://www.instagram.com/espacodzane/",
@@ -162,7 +162,7 @@ export default function Home() {
             <div className="section-intro contact-intro"><div><p className="ds-kicker">Contatos oficiais</p><h2>Fale com quem vai cuidar da sua peça.</h2></div><p>Escolha o canal que for mais prático para você. Para orçamento e disponibilidade, o WhatsApp é o caminho mais rápido.</p></div>
             <div className="contact-grid">
               <a href={contactLinks.address} target="_blank" rel="noreferrer" className="contact-card"><span className="contact-card__ticket">contato 01</span><span className="contact-card__icon"><MapPin className="size-5" aria-hidden="true" /></span><span><small>Endereço</small><strong>Rua João Gualberto Braga, 96</strong><em>Campo Grande/RJ · Ver rota</em></span><ArrowUpRight className="contact-card__arrow size-4" aria-hidden="true" /></a>
-              <a href={contactLinks.phone} className="contact-card"><span className="contact-card__ticket">contato 02</span><span className="contact-card__icon"><Phone className="size-5" aria-hidden="true" /></span><span><small>Telefone e WhatsApp</small><strong>(21) 98733-9633</strong><em>Toque para ligar</em></span><ArrowUpRight className="contact-card__arrow size-4" aria-hidden="true" /></a>
+              <a href={contactLinks.phone} className="contact-card"><span className="contact-card__ticket">contato 02</span><span className="contact-card__icon"><Phone className="size-5" aria-hidden="true" /></span><span><small>Telefone e WhatsApp</small><strong>(21) 99028-9491</strong><em>Toque para ligar</em></span><ArrowUpRight className="contact-card__arrow size-4" aria-hidden="true" /></a>
               <a href={contactLinks.instagramAtelier} target="_blank" rel="noreferrer" className="contact-card"><span className="contact-card__ticket">contato 03</span><span className="contact-card__icon"><Instagram className="size-5" aria-hidden="true" /></span><span><small>Instagram do ateliê</small><strong>@espacodzane</strong><em>Acompanhar novidades</em></span><ArrowUpRight className="contact-card__arrow size-4" aria-hidden="true" /></a>
               <a href={contactLinks.instagramRose} target="_blank" rel="noreferrer" className="contact-card"><span className="contact-card__ticket">contato 04</span><span className="contact-card__icon"><Instagram className="size-5" aria-hidden="true" /></span><span><small>Instagram</small><strong>@rosesrocha10</strong><em>Visitar perfil</em></span><ArrowUpRight className="contact-card__arrow size-4" aria-hidden="true" /></a>
             </div>
